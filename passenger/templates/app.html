@@ -1,0 +1,21 @@
+<html>
+<body>
+    {% if data_passengers %}
+    <table>
+        <thead>
+            <th>fIRSTNAME</TH>
+                <th>lastname</th>
+        </thead>
+       {%for chars in data_passengers%}
+            {% comment %} <h1>Hi {{chars.firstname}} {{chars.lastname}}</h1> {% endcomment %}
+<tr>
+    <td>{{chars.firstname}}</td>
+    <td>{{chars.lastname}}</td>
+</tr>
+{%endfor%}
+    </table>
+    {%else%}
+        <h1>No data</h1>
+    {%endif%}
+</body>
+</html>
